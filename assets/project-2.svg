@@ -1,35 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="356" viewBox="0 0 490 356" fill="none" role="img" aria-label="AI Coding Assistant — project card" font-family="'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"><title>AI Coding Assistant — project card</title><defs>
-<filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-  <feGaussianBlur stdDeviation="3.2" result="b"/>
-  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
-  <feGaussianBlur stdDeviation="6" result="b"/>
-  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/>
-  <stop offset="0.55" stop-color="#00C9A7" stop-opacity="0.25"/>
-  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="edge" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#00C9A7" stop-opacity="0"/>
-  <stop offset="0.5" stop-color="#00C9A7" stop-opacity="0.85"/>
-  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
-</linearGradient>
-</defs>
-        <rect x="0.5" y="0.5" width="489" height="355" rx="14" fill="#0B1418" stroke="#164040"/>
-        <rect x="0.5" y="0.5" width="489" height="355" rx="14" stroke="#00C9A7" stroke-opacity="0.0">
-          <animate attributeName="stroke-opacity" values="0;0.55;0" dur="5s" begin="1.4s" repeatCount="indefinite"/></rect>
-        <path d="M0.5 46 V14 Q0.5 0.5 14 0.5 H80" stroke="#00C9A7" stroke-width="2"/>
-        <path d="M489.5 310 V342 Q489.5 355.5 476 355.5 H410" stroke="#00C9A7" stroke-width="2" stroke-opacity="0.6"/>
-        <text x="466" y="76" font-size="62" font-weight="800" text-anchor="end" stroke="#00C9A7" stroke-opacity="0.22" stroke-width="1.2" fill="none">02</text>
-        <text x="28" y="44" font-size="10.5" fill="#00C9A7" letter-spacing="1.6">LLM TOOLING  ·  DEVELOPER PRODUCTIVITY</text>
-        <text x="28" y="88" font-size="19" fill="#E6FFFA" font-weight="700">AI Coding Assistant</text>
-        <text x="28" y="156" font-size="12" fill="#8FB8B0" >An intelligent developer-support platform combining</text><text x="28" y="175" font-size="12" fill="#8FB8B0" >LLMs, tool-assisted reasoning, and code analysis</text><text x="28" y="194" font-size="12" fill="#8FB8B0" >pipelines for contextual debugging, logic explanation,</text><text x="28" y="213" font-size="12" fill="#8FB8B0" >and AI-driven development workflows.</text>
-        <rect x="28" y="238" width="60" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="58" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">Python</text><rect x="95.6" y="238" width="66" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="129" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">FastAPI</text><rect x="169.79999999999998" y="238" width="73" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="206" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">LLM APIs</text><rect x="250.59999999999997" y="238" width="106" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="303" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">Vector Search</text><rect x="28" y="265" width="139" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="97" y="279.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">Prompt Engineering</text>
-        <rect x="28" y="300" width="172" height="32" rx="8" fill="#0F2626" stroke="#00C9A7" stroke-opacity="0.8"/>
-        <text x="46" y="321" font-size="12" font-weight="700" fill="#00C9A7" letter-spacing="2">VIEW REPO</text>
-        <path d="M168 316 H182 M177 311 L182 316 L177 321" stroke="#00C9A7" stroke-width="1.8">
-          <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.8s" repeatCount="indefinite"/></path>
-        </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="524" viewBox="0 0 326 524" fill="none" role="img" aria-label="AI Coding Assistant — project card" font-family="'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"><title>AI Coding Assistant — project card</title><defs>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/><stop offset="1" stop-color="#00C9A7" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeR" x1="1" x2="0"><stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/><stop offset="1" stop-color="#00C9A7" stop-opacity="0"/></linearGradient>
+<pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4.5" cy="4.5" r="1.5" fill="#00C9A7" fill-opacity="0.55"/></pattern>
+<pattern id="htr" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4.5" cy="4.5" r="1.5" fill="#F28FAD" fill-opacity="0.5"/></pattern>
+<linearGradient id="ig" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="im"><rect width="326" height="170" fill="url(#ig)"/></mask></defs>
+    <path d="M0.5 0.5 H299.5 L325.5 26.5 V523.5 L325.5 523.5 H26.5 L0.5 497.5 V0.5 Z" fill="#0B1418" stroke="#164040"/>
+    <clipPath id="ic"><polygon points="1,1 325,1 325,112 1,168"/></clipPath>
+    <g clip-path="url(#ic)"><rect width="326" height="170" fill="#0F2626"/>
+      <rect width="326" height="170" fill="url(#ht)" mask="url(#im)" opacity=".7"/><rect x="30" y="20" width="266" height="88" rx="8" fill="#070B0F" stroke="#164040"/><circle cx="44" cy="34" r="3" fill="#F28FAD" fill-opacity=".8"/><circle cx="56" cy="34" r="3" fill="#0A7A68" fill-opacity=".8"/><circle cx="68" cy="34" r="3" fill="#00C9A7" fill-opacity=".8"/><rect x="44" y="46.0" width="0" height="5" rx="2.5" fill="#00C9A7" fill-opacity=".85"><animate attributeName="width" values="0;150;150;0" keyTimes="0;.4;.9;1" dur="8s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="58" y="56.5" width="0" height="5" rx="2.5" fill="#5C7C7A" fill-opacity=".85"><animate attributeName="width" values="0;90;90;0" keyTimes="0;.4;.9;1" dur="8s" begin="0.35s" repeatCount="indefinite"/></rect><rect x="44" y="67.0" width="0" height="5" rx="2.5" fill="#88DDCC" fill-opacity=".85"><animate attributeName="width" values="0;190;190;0" keyTimes="0;.4;.9;1" dur="8s" begin="0.70s" repeatCount="indefinite"/></rect><rect x="58" y="77.5" width="0" height="5" rx="2.5" fill="#5C7C7A" fill-opacity=".85"><animate attributeName="width" values="0;120;120;0" keyTimes="0;.4;.9;1" dur="8s" begin="1.05s" repeatCount="indefinite"/></rect><rect x="44" y="88.0" width="0" height="5" rx="2.5" fill="#00C9A7" fill-opacity=".85"><animate attributeName="width" values="0;170;170;0" keyTimes="0;.4;.9;1" dur="8s" begin="1.40s" repeatCount="indefinite"/></rect><rect x="58" y="98.5" width="0" height="5" rx="2.5" fill="#F28FAD" fill-opacity=".85"><animate attributeName="width" values="0;70;70;0" keyTimes="0;.4;.9;1" dur="8s" begin="1.75s" repeatCount="indefinite"/></rect><rect x="196" y="84" width="76" height="22" rx="11" fill="#00C9A7" fill-opacity=".18" stroke="#00C9A7"/><text x="234" y="99" font-size="9.5" fill="#00C9A7" text-anchor="middle">explain()</text></g>
+    <polyline points="1,168 325,112" stroke="#00C9A7" stroke-width="2"/>
+    <text x="310" y="510" font-size="86" font-weight="900" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" text-anchor="end" fill="none" stroke="#00C9A7" stroke-opacity=".10" stroke-width="1.2">助</text>
+    <polygon points="28,14 140,14 132,36 20,36" fill="#0B1418" stroke="#00C9A7" stroke-opacity=".9"/>
+    <text x="80" y="29" font-size="10" font-weight="800" fill="#00C9A7" text-anchor="middle" letter-spacing="2.5">CH.02</text>
+    <text x="24" y="196" font-size="9.5" fill="#00C9A7" letter-spacing="2">LLM TOOLING · DEVELOPER PRODUCTIVITY</text>
+    <text x="24" y="212" font-size="19" fill="#E6FFFA" font-weight="900">AI Coding Assistant</text><text x="24" y="242.0" font-size="12" fill="#8FB8B0" >An intelligent developer-support</text><text x="24" y="260.5" font-size="12" fill="#8FB8B0" >platform combining LLMs, tool-assisted</text><text x="24" y="279.0" font-size="12" fill="#8FB8B0" >reasoning, and code analysis pipelines</text><text x="24" y="297.5" font-size="12" fill="#8FB8B0" >for contextual debugging, logic</text><text x="24" y="316.0" font-size="12" fill="#8FB8B0" >explanation, and AI-driven development</text><text x="24" y="334.5" font-size="12" fill="#8FB8B0" >workflows.</text><rect x="24" y="363.0" width="60" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="54" y="377.5" font-size="10" fill="#88DDCC" text-anchor="middle">Python</text><rect x="91.6" y="363.0" width="66" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="125" y="377.5" font-size="10" fill="#88DDCC" text-anchor="middle">FastAPI</text><rect x="165.79999999999998" y="363.0" width="73" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="202" y="377.5" font-size="10" fill="#88DDCC" text-anchor="middle">LLM APIs</text><rect x="24" y="390.0" width="106" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="77" y="404.5" font-size="10" fill="#88DDCC" text-anchor="middle">Vector Search</text><rect x="137.8" y="390.0" width="139" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="207" y="404.5" font-size="10" fill="#88DDCC" text-anchor="middle">Prompt Engineering</text>
+    <polygon points="34,466 194,466 184,498 24,498" fill="#0F2626" stroke="#00C9A7" stroke-opacity=".9"/><text x="46" y="487" font-size="12" font-weight="800" fill="#00C9A7" letter-spacing="2.5">VIEW REPO</text><path d="M172 482 H186 M181 477 L186 482 L181 487" stroke="#00C9A7" stroke-width="1.8"><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.8s" repeatCount="indefinite"/></path>
+    </svg>

@@ -1,35 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="356" viewBox="0 0 490 356" fill="none" role="img" aria-label="Flood Probability Prediction — XAI — project card" font-family="'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"><title>Flood Probability Prediction — XAI — project card</title><defs>
-<filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-  <feGaussianBlur stdDeviation="3.2" result="b"/>
-  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
-  <feGaussianBlur stdDeviation="6" result="b"/>
-  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/>
-  <stop offset="0.55" stop-color="#00C9A7" stop-opacity="0.25"/>
-  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="edge" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#00C9A7" stop-opacity="0"/>
-  <stop offset="0.5" stop-color="#00C9A7" stop-opacity="0.85"/>
-  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
-</linearGradient>
-</defs>
-        <rect x="0.5" y="0.5" width="489" height="355" rx="14" fill="#0B1418" stroke="#164040"/>
-        <rect x="0.5" y="0.5" width="489" height="355" rx="14" stroke="#00C9A7" stroke-opacity="0.0">
-          <animate attributeName="stroke-opacity" values="0;0.55;0" dur="5s" begin="2.8s" repeatCount="indefinite"/></rect>
-        <path d="M0.5 46 V14 Q0.5 0.5 14 0.5 H80" stroke="#00C9A7" stroke-width="2"/>
-        <path d="M489.5 310 V342 Q489.5 355.5 476 355.5 H410" stroke="#00C9A7" stroke-width="2" stroke-opacity="0.6"/>
-        <text x="466" y="76" font-size="62" font-weight="800" text-anchor="end" stroke="#00C9A7" stroke-opacity="0.22" stroke-width="1.2" fill="none">04</text>
-        <text x="28" y="44" font-size="10.5" fill="#00C9A7" letter-spacing="1.6">EXPLAINABLE AI  ·  DISASTER PREPAREDNESS</text>
-        <text x="28" y="88" font-size="19" fill="#E6FFFA" font-weight="700">Flood Probability Prediction — XAI</text>
-        <text x="28" y="156" font-size="12" fill="#8FB8B0" >An interpretable ML system predicting flood risk from</text><text x="28" y="175" font-size="12" fill="#8FB8B0" >climatic and environmental data, replacing black-box</text><text x="28" y="194" font-size="12" fill="#8FB8B0" >models with SHAP-driven transparent predictions for</text><text x="28" y="213" font-size="12" fill="#8FB8B0" >disaster preparedness workflows.</text>
-        <rect x="28" y="238" width="60" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="58" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">Python</text><rect x="95.6" y="238" width="99" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="145" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">Scikit-Learn</text><rect x="202.79999999999998" y="238" width="46" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="226" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">SHAP</text><rect x="257.2" y="238" width="112" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="313" y="252.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">Explainable AI</text><rect x="28" y="265" width="139" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="97" y="279.5" font-size="10.5" fill="#88DDCC" text-anchor="middle">Data Visualization</text>
-        <rect x="28" y="300" width="172" height="32" rx="8" fill="#0F2626" stroke="#00C9A7" stroke-opacity="0.8"/>
-        <text x="46" y="321" font-size="12" font-weight="700" fill="#00C9A7" letter-spacing="2">VIEW REPO</text>
-        <path d="M168 316 H182 M177 311 L182 316 L177 321" stroke="#00C9A7" stroke-width="1.8">
-          <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.8s" repeatCount="indefinite"/></path>
-        </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="524" viewBox="0 0 326 524" fill="none" role="img" aria-label="Flood Probability Prediction — XAI — project card" font-family="'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"><title>Flood Probability Prediction — XAI — project card</title><defs>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/><stop offset="1" stop-color="#00C9A7" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeR" x1="1" x2="0"><stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/><stop offset="1" stop-color="#00C9A7" stop-opacity="0"/></linearGradient>
+<pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4.5" cy="4.5" r="1.5" fill="#00C9A7" fill-opacity="0.55"/></pattern>
+<pattern id="htr" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4.5" cy="4.5" r="1.5" fill="#F28FAD" fill-opacity="0.5"/></pattern>
+<linearGradient id="ig" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="im"><rect width="326" height="170" fill="url(#ig)"/></mask></defs>
+    <path d="M26.5 0.5 H325.5 L325.5 0.5 V523.5 L325.5 523.5 H26.5 L0.5 497.5 V26.5 Z" fill="#0B1418" stroke="#164040"/>
+    <clipPath id="ic"><polygon points="1,1 325,1 325,112 1,168"/></clipPath>
+    <g clip-path="url(#ic)"><rect width="326" height="170" fill="#0F2626"/>
+      <rect width="326" height="170" fill="url(#ht)" mask="url(#im)" opacity=".7"/><line x1="170" y1="12" x2="170" y2="128" stroke="#E6FFFA" stroke-opacity=".5" stroke-dasharray="3 4"/><rect x="170" y="22" width="0" height="11" fill="#00C9A7" fill-opacity=".85" transform=""><animate attributeName="width" values="0;118;118;0" keyTimes="0;.3;.9;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="170" y="39" width="0" height="11" fill="#00C9A7" fill-opacity=".85" transform=""><animate attributeName="width" values="0;91;91;0" keyTimes="0;.3;.9;1" dur="7s" begin="0.2s" repeatCount="indefinite"/></rect><rect x="170" y="56" width="0" height="11" fill="#00C9A7" fill-opacity=".85" transform=""><animate attributeName="width" values="0;65;65;0" keyTimes="0;.3;.9;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></rect><rect x="170" y="73" width="0" height="11" fill="#F28FAD" fill-opacity=".85" transform="translate(0,0)"><animate attributeName="width" values="0;42;42;0" keyTimes="0;.3;.9;1" dur="7s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="x" values="170;128;128;170" keyTimes="0;.3;.9;1" dur="7s" begin="0.6s" repeatCount="indefinite"/></rect><rect x="170" y="90" width="0" height="11" fill="#00C9A7" fill-opacity=".85" transform=""><animate attributeName="width" values="0;30;30;0" keyTimes="0;.3;.9;1" dur="7s" begin="0.8s" repeatCount="indefinite"/></rect><rect x="170" y="107" width="0" height="11" fill="#F28FAD" fill-opacity=".85" transform="translate(0,0)"><animate attributeName="width" values="0;76;76;0" keyTimes="0;.3;.9;1" dur="7s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="x" values="170;94;94;170" keyTimes="0;.3;.9;1" dur="7s" begin="1.0s" repeatCount="indefinite"/></rect></g>
+    <polyline points="1,168 325,112" stroke="#00C9A7" stroke-width="2"/>
+    <text x="310" y="510" font-size="86" font-weight="900" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" text-anchor="end" fill="none" stroke="#00C9A7" stroke-opacity=".10" stroke-width="1.2">洪</text>
+    <polygon points="28,14 140,14 132,36 20,36" fill="#0B1418" stroke="#00C9A7" stroke-opacity=".9"/>
+    <text x="80" y="29" font-size="10" font-weight="800" fill="#00C9A7" text-anchor="middle" letter-spacing="2.5">CH.04</text>
+    <text x="24" y="196" font-size="9.5" fill="#00C9A7" letter-spacing="2">EXPLAINABLE AI · DISASTER PREPAREDNESS</text>
+    <text x="24" y="212" font-size="19" fill="#E6FFFA" font-weight="900">Flood Probability</text><text x="24" y="238" font-size="19" fill="#E6FFFA" font-weight="900">Prediction — XAI</text><text x="24" y="268.0" font-size="12" fill="#8FB8B0" >An interpretable ML system predicting</text><text x="24" y="286.5" font-size="12" fill="#8FB8B0" >flood risk from climatic and</text><text x="24" y="305.0" font-size="12" fill="#8FB8B0" >environmental data, replacing black-</text><text x="24" y="323.5" font-size="12" fill="#8FB8B0" >box models with SHAP-driven</text><text x="24" y="342.0" font-size="12" fill="#8FB8B0" >transparent predictions for disaster</text><text x="24" y="360.5" font-size="12" fill="#8FB8B0" >preparedness workflows.</text><rect x="24" y="389.0" width="60" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="54" y="403.5" font-size="10" fill="#88DDCC" text-anchor="middle">Python</text><rect x="91.6" y="389.0" width="99" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="141" y="403.5" font-size="10" fill="#88DDCC" text-anchor="middle">Scikit-Learn</text><rect x="198.79999999999998" y="389.0" width="46" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="222" y="403.5" font-size="10" fill="#88DDCC" text-anchor="middle">SHAP</text><rect x="24" y="416.0" width="112" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="80" y="430.5" font-size="10" fill="#88DDCC" text-anchor="middle">Explainable AI</text><rect x="144.39999999999998" y="416.0" width="139" height="21" rx="10.5" fill="#0F2626" stroke="#164040"/><text x="214" y="430.5" font-size="10" fill="#88DDCC" text-anchor="middle">Data Visualization</text>
+    <polygon points="34,466 194,466 184,498 24,498" fill="#0F2626" stroke="#00C9A7" stroke-opacity=".9"/><text x="46" y="487" font-size="12" font-weight="800" fill="#00C9A7" letter-spacing="2.5">VIEW REPO</text><path d="M172 482 H186 M181 477 L186 482 L181 487" stroke="#00C9A7" stroke-width="1.8"><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.8s" repeatCount="indefinite"/></path>
+    </svg>
