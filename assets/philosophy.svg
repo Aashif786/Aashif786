@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" fill="none" role="img" aria-label="Philosophy: Think, Build, Solve" font-family="'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"><title>Philosophy: Think, Build, Solve</title><defs>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+  <feGaussianBlur stdDeviation="3.2" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="6" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+  <stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/>
+  <stop offset="0.55" stop-color="#00C9A7" stop-opacity="0.25"/>
+  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" x2="1" y1="0" y2="0">
+  <stop offset="0" stop-color="#00C9A7" stop-opacity="0"/>
+  <stop offset="0.5" stop-color="#00C9A7" stop-opacity="0.85"/>
+  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
+</linearGradient>
+</defs>
+        <rect x="0.5" y="0.5" width="319" height="199" rx="12" fill="#0B1418" stroke="#164040"/>
+        <path d="M0.5 40 V12 Q0.5 0.5 12 0.5 H60" stroke="#00C9A7" stroke-width="2"/>
+        <text x="296" y="74" font-size="58" font-weight="800" text-anchor="end" fill="none" stroke="#00C9A7" stroke-opacity="0.3" stroke-width="1.2">01</text>
+        <text x="26" y="68" font-size="22" font-weight="800" letter-spacing="5" fill="#00C9A7" filter="url(#glow)">THINK</text>
+        <path d="M26 88 H90" stroke="#00C9A7" stroke-width="2" stroke-opacity="0.8"/>
+        <text x="26" y="124" font-size="13" fill="#8FB8B0" >Frame the problem before the model.</text><text x="26" y="145" font-size="13" fill="#8FB8B0" >Understand the data, the user and</text><text x="26" y="166" font-size="13" fill="#8FB8B0" >the constraint.</text>
+        <path d="M326.0 94.0 L333.0 100.0 L326.0 106.0" stroke="#00C9A7" stroke-width="1.8"><animate attributeName="stroke-opacity" values="0.2;1;0.2" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></path>
+        <rect x="340.5" y="0.5" width="319" height="199" rx="12" fill="#0B1418" stroke="#164040"/>
+        <path d="M340.5 40 V12 Q340.5 0.5 352 0.5 H400" stroke="#00C9A7" stroke-width="2"/>
+        <text x="636" y="74" font-size="58" font-weight="800" text-anchor="end" fill="none" stroke="#00C9A7" stroke-opacity="0.3" stroke-width="1.2">02</text>
+        <text x="366" y="68" font-size="22" font-weight="800" letter-spacing="5" fill="#00C9A7" filter="url(#glow)">BUILD</text>
+        <path d="M366 88 H430" stroke="#00C9A7" stroke-width="2" stroke-opacity="0.8"/>
+        <text x="366" y="124" font-size="13" fill="#8FB8B0" >Ship clean, scalable systems: APIs,</text><text x="366" y="145" font-size="13" fill="#8FB8B0" >pipelines and interfaces that hold</text><text x="366" y="166" font-size="13" fill="#8FB8B0" >up in production.</text>
+        <path d="M666.0 94.0 L673.0 100.0 L666.0 106.0" stroke="#00C9A7" stroke-width="1.8"><animate attributeName="stroke-opacity" values="0.2;1;0.2" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></path>
+        <rect x="680.5" y="0.5" width="319" height="199" rx="12" fill="#0B1418" stroke="#164040"/>
+        <path d="M680.5 40 V12 Q680.5 0.5 692 0.5 H740" stroke="#00C9A7" stroke-width="2"/>
+        <text x="976" y="74" font-size="58" font-weight="800" text-anchor="end" fill="none" stroke="#00C9A7" stroke-opacity="0.3" stroke-width="1.2">03</text>
+        <text x="706" y="68" font-size="22" font-weight="800" letter-spacing="5" fill="#00C9A7" filter="url(#glow)">SOLVE</text>
+        <path d="M706 88 H770" stroke="#00C9A7" stroke-width="2" stroke-opacity="0.8"/>
+        <text x="706" y="124" font-size="13" fill="#8FB8B0" >Close the loop with explainable,</text><text x="706" y="145" font-size="13" fill="#8FB8B0" >measurable outcomes that people can</text><text x="706" y="166" font-size="13" fill="#8FB8B0" >actually trust.</text>
+        </svg>

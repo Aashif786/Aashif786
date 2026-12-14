@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" fill="none" role="img" aria-label="08 CONNECT" font-family="'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"><title>08 CONNECT</title><defs>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+  <feGaussianBlur stdDeviation="3.2" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="6" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+  <stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/>
+  <stop offset="0.55" stop-color="#00C9A7" stop-opacity="0.25"/>
+  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" x2="1" y1="0" y2="0">
+  <stop offset="0" stop-color="#00C9A7" stop-opacity="0"/>
+  <stop offset="0.5" stop-color="#00C9A7" stop-opacity="0.85"/>
+  <stop offset="1" stop-color="#00C9A7" stop-opacity="0"/>
+</linearGradient>
+</defs>
+    <rect x="0.5" y="12.5" width="46" height="38" rx="5" fill="#0F2626" stroke="#00C9A7" stroke-opacity="0.7"/>
+    <text x="23.5" y="37" font-size="15" font-weight="700" fill="#00C9A7" text-anchor="middle">08</text>
+    <text x="66" y="29" font-size="21" font-weight="800" fill="#E6FFFA" letter-spacing="5">CONNECT</text>
+    <text x="66" y="48" font-size="12" fill="#5C7C7A">// let&#x27;s build something</text>
+    <path d="M0 64 H1000" stroke="#164040" stroke-width="1"/>
+    <path d="M0 64 H320" stroke="url(#fade)" stroke-width="2"/>
+    <circle cy="64" r="3" fill="#00C9A7" filter="url(#glow)">
+      <animate attributeName="cx" from="0" to="1000" dur="6s" repeatCount="indefinite"/></circle>
+    </svg>
