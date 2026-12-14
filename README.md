@@ -1,71 +1,115 @@
-<div align="center">
-<img src="assets/header.svg" width="100%" alt="Aashif Shadin — AI Engineer · Full Stack Developer · Data Scientist" />
-<img src="https://komarev.com/ghpvc/?username=Aashif786&label=PROFILE%20VIEWS&color=00C9A7&style=flat-square&labelColor=0D1117" alt="Profile views" />
-</div>
+<!-- Hero -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img src="assets/hero-dark.svg" width="100%" alt="Aashif Shadin — AI Engineer, Full Stack Developer, Data Scientist">
+  </picture>
+</p>
+
+<!-- Social & Connect Pills (adjacent tags prevent link underline gaps) -->
+<p align="center">
+  <a href="https://github.com/Aashif786"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pill-github-light.svg"><img src="assets/pill-github-dark.svg" height="38" alt="GitHub"></picture></a>
+  <a href="https://www.linkedin.com/in/aashifnoor/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pill-linkedin-light.svg"><img src="assets/pill-linkedin-dark.svg" height="38" alt="LinkedIn"></picture></a>
+  <a href="https://leetcode.com/u/Aashif_AK/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pill-leetcode-light.svg"><img src="assets/pill-leetcode-dark.svg" height="38" alt="LeetCode"></picture></a>
+  <a href="mailto:aashifanshaf786@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pill-email-light.svg"><img src="assets/pill-email-dark.svg" height="38" alt="Email"></picture></a>
+  <a href="https://www.instagram.com/sleepyy_zoro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/pill-instagram-light.svg"><img src="assets/pill-instagram-dark.svg" height="38" alt="Instagram @sleepyy_zoro"></picture></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aashif786&label=PROFILE%20VIEWS&color=22D3EE&style=flat-square&labelColor=11161F" alt="Profile views" />
+</p>
+
 <br/>
-<img src="assets/sec-about.svg" width="100%" alt="01 About" />
-<img src="assets/about.svg" width="100%" alt="Aashif Shadin K N — AI Engineer & Full Stack Developer, B.Tech AI & Data Science, Coimbatore, India. Open to internships and collaborations." />
+
+<!-- Identity Dossier & System Pipeline -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dossier-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/dossier-light.svg">
+    <img src="assets/dossier-dark.svg" width="100%" alt="About Aashif Shadin and System Pipeline">
+  </picture>
+</p>
+
+<!-- Luffy Quote Centerpiece -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/quote-light.svg">
+    <img src="assets/quote-dark.svg" width="100%" alt="As long as you're alive, there are infinite chances. — Monkey D. Luffy">
+  </picture>
+</p>
+
 <br/>
-<img src="assets/sec-philosophy.svg" width="100%" alt="02 Philosophy" />
-<img src="assets/philosophy.svg" width="100%" alt="Think. Build. Solve." />
+
+<!-- Featured Projects (2x2 Bento Grid) -->
+<p align="center">
+  <sub><strong>FEATURED QUESTS</strong> &nbsp;·&nbsp; <em>selected engineering builds</em></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Aashif786/Recruitment_Intelligence_and_Management_System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img src="assets/project-1-dark.svg" width="49%" alt="Recruitment Intelligence & Management System — view repo"></picture></a>&nbsp;<a href="https://github.com/Aashif786/Coding_Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img src="assets/project-2-dark.svg" width="49%" alt="AI Coding Assistant — view repo"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Aashif786/Price-Prediction-Model-for-Agricultural-Products"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img src="assets/project-3-dark.svg" width="49%" alt="Agricultural Price Prediction System — view repo"></picture></a>&nbsp;<a href="https://github.com/Aashif786/Projects/tree/main/Flood%20Prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img src="assets/project-4-dark.svg" width="49%" alt="Flood Probability Prediction — XAI — view repo"></picture></a>
+</p>
+
 <br/>
-<img src="assets/sec-projects.svg" width="100%" alt="03 Projects" />
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Aashif786/Recruitment_Intelligence_and_Management_System"><img src="assets/project-1.svg" width="100%" alt="Recruitment Intelligence & Management System — view repo" /></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Aashif786/Coding_Assistant"><img src="assets/project-2.svg" width="100%" alt="AI Coding Assistant — view repo" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Aashif786/Price-Prediction-Model-for-Agricultural-Products"><img src="assets/project-3.svg" width="100%" alt="Agricultural Price Prediction System — view repo" /></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Aashif786/Projects/tree/main/Flood%20Prediction"><img src="assets/project-4.svg" width="100%" alt="Flood Probability Prediction — XAI — view repo" /></a>
-</td>
-</tr>
-</table>
+
+<!-- Telemetry, Coding Rhythm & Languages -->
+<p align="center">
+  <sub><strong>TELEMETRY &amp; CODING RHYTHM</strong> &nbsp;·&nbsp; <em>auto-synced from GitHub &amp; LeetCode</em></sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg">
+    <img src="assets/telemetry-dark.svg" width="100%" alt="GitHub Telemetry, LeetCode Stats, Weekly Rhythm & Language Mix">
+  </picture>
+</p>
+
 <br/>
-<img src="assets/sec-pipeline.svg" width="100%" alt="04 Pipeline" />
-<img src="assets/pipeline.svg" width="100%" alt="Raw data, feature engineering, model or agent, explainability, FastAPI service, React interface, decision." />
+
+<!-- Engineering Toolbox -->
+<p align="center">
+  <sub><strong>ARSENAL &amp; TOOLBOX</strong> &nbsp;·&nbsp; <em>technologies I build with</em></sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg">
+    <img src="assets/toolbox-dark.svg" width="100%" alt="Tech Stack & Engineering Toolbox">
+  </picture>
+</p>
+
+<!-- Collapsible Credentials & How It's Built -->
+<details>
+  <summary><sub>📜 <strong>Credentials &amp; Certificates</strong> (highlights from the archive)</sub></summary>
+  <br/>
+
+  - **Machine Learning Specialization** — Coursera · <a href="Certificate/pdf/727622BAD099%20AASHIF%20SHADIN%20K%20N%28ML-Coursera%29.pdf">View Certificate</a>
+  - **Data Analytics Simulation** — Accenture · <a href="Certificate/pdf/727622BAD099%20AASHIF%20SHADIN%20K%20N%28DA-Accenture%29.pdf">View Certificate</a>
+  - **Prompt Engineering** — Udemy · <a href="Certificate/pdf/727622BAD099%20AASHIF%20SHADIN%20K%20N%28Prompt%20Engineering-Udemy%29.pdf">View Certificate</a>
+  - **MERN Stack Development** — Novitech · <a href="Certificate/pdf/727622BAD099%20AASHIF%20SHADIN%20K%20N%28MERN-Novitech%29%20.pdf">View Certificate</a>
+  - **DevOps · Power BI · Linux · Python · Java · SQL** — <a href="Certificate/pdf">Browse all 20 certificates</a>
+</details>
+
+<details>
+  <summary><sub>⚙️ <strong>How this profile is generated</strong></sub></summary>
+  <br/>
+
+  Every card on this page is rendered as a pure dual-theme (dark/light) SVG from [`gen.py`](gen.py) with live GitHub contribution rhythm, language bytes, and LeetCode telemetry — zero third-party theme mismatches. Refresh locally via `python gen.py --fetch`.
+</details>
+
 <br/>
-<img src="assets/sec-stack.svg" width="100%" alt="05 Stack" />
-<img src="assets/stack.svg" width="100%" alt="Tech stack: Python, Java, SQL, JavaScript, C/C++, FastAPI, React, Docker, Node.js, Scikit-Learn, OpenAI API, TensorFlow, LangChain, SHAP, PyTorch, Pandas, Jupyter, NumPy, Matplotlib, Seaborn, PostgreSQL, MySQL, Redis, Git, GitHub, VS Code, Linux, Postman." />
-<br/>
-<img src="assets/sec-analytics.svg" width="100%" alt="06 Analytics" />
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="middle">
-<img src="https://streak-stats.demolab.com/?user=Aashif786&hide_border=true&background=0D1117&stroke=0F2626&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=88DDCC&dates=5C7C7A" width="100%" alt="GitHub streak" />
-</td>
-<td width="50%" align="center" valign="middle">
-<img src="https://leetcard.jacoblin.cool/Aashif_AK?theme=dark&font=JetBrains+Mono&ext=activity&border=0&radius=12" width="100%" alt="LeetCode stats" />
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
-<img src="https://github-readme-stats.vercel.app/api?username=Aashif786&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=00C9A7&text_color=88DDCC&ring_color=00C9A7" width="100%" alt="GitHub stats" />
-</td>
-<td width="50%" align="center" valign="middle">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aashif786&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=88DDCC" width="100%" alt="Top languages" />
-</td>
-</tr>
-</table>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aashif786&theme=react-dark&bg_color=0D1117&color=00C9A7&line=00C9A7&point=FFFFFF&area=true&area_color=00C9A7&hide_border=true" width="100%" alt="Contribution activity graph" />
-<br/>
-<img src="assets/sec-languages.svg" width="100%" alt="07 Languages" />
-<img src="assets/spoken.svg" width="100%" alt="Spoken languages" />
-<br/>
-<img src="assets/sec-connect.svg" width="100%" alt="08 Connect" />
-<div align="center">
-<a href="https://github.com/Aashif786"><img src="assets/btn-github.svg" height="52" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/aashifnoor/"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/Aashif_AK/"><img src="assets/btn-leetcode.svg" height="52" alt="LeetCode" /></a>
-<a href="mailto:aashifanshaf786@gmail.com"><img src="assets/btn-email.svg" height="52" alt="Email" /></a>
-<a href="https://www.instagram.com/sleepyy_zoro"><img src="assets/btn-instagram.svg" height="52" alt="Instagram" /></a>
-</div>
-<br/>
-<img src="assets/footer.svg" width="100%" alt="No matter what anybody tells you, words and ideas can change the world. Keep building. Keep learning." />
+
+<!-- Footer Horizon -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+    <img src="assets/footer-dark.svg" width="100%" alt="Think. Build. Solve. — Aashif Shadin K N">
+  </picture>
+</p>
