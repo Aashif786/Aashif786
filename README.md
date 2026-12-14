@@ -57,7 +57,7 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aashif786&theme=react-dark&bg_color=0D1117&color=00C9A7&line=00C9A7&point=FFFFFF&area=true&area_color=00C9A7&hide_border=true" width="100%" alt="Contribution activity graph" />
 <br/>
 <img src="assets/sec-languages.svg" width="100%" alt="07 Languages" />
-<img src="assets/spoken.svg" width="100%" alt="Spoken languages: Tamil (native), English (professional), Hindi, Urdu, Malayalam (basic), Deutsch (Guten Morgen!)." />
+<img src="assets/spoken.svg" width="100%" alt="Spoken languages" />
 <br/>
 <img src="assets/sec-connect.svg" width="100%" alt="08 Connect" />
 <div align="center">
