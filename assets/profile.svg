@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" fill="none" role="img" aria-label="Character file: Aashif Shadin K N — AI engineer and full stack developer, B.Tech AI &amp; Data Science, Coimbatore. Open to internships and collaborations." font-family="'JetBrains Mono','SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"><title>Character file: Aashif Shadin K N — AI engineer and full stack developer, B.Tech AI &amp; Data Science, Coimbatore. Open to internships and collaborations.</title><defs>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/><stop offset="1" stop-color="#00C9A7" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeR" x1="1" x2="0"><stop offset="0" stop-color="#00C9A7" stop-opacity="0.9"/><stop offset="1" stop-color="#00C9A7" stop-opacity="0"/></linearGradient>
+<pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4.5" cy="4.5" r="1.5" fill="#00C9A7" fill-opacity="0.55"/></pattern>
+<pattern id="htr" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4.5" cy="4.5" r="1.5" fill="#F28FAD" fill-opacity="0.5"/></pattern>
+
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <mask id="cm"><rect width="330" height="170" fill="url(#g1)"/></mask>
+    <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <mask id="bm"><rect x="720" y="263" width="258" height="120" fill="url(#g2)"/></mask>
+    </defs>
+    <!-- player card -->
+    <path d="M0.5 0.5 H299.5 L329.5 30.5 V479.5 L329.5 479.5 H30.5 L0.5 449.5 V0.5 Z" fill="#0B1418" stroke="#164040"/>
+    <path d="M0.5 0.5 H110" stroke="#00C9A7" stroke-width="2.5"/>
+    <rect x="1" y="1" width="328" height="170" fill="url(#ht)" mask="url(#cm)" opacity=".5"/>
+    <text x="26" y="34" font-size="11" font-weight="800" fill="#00C9A7" letter-spacing="4">CHARACTER FILE</text>
+    <text x="304" y="34" font-size="11" fill="#F28FAD" text-anchor="end" letter-spacing="2">No.001</text>
+    <g transform="translate(165,128)">
+      <polygon points="0.0,-78.0 67.5,-39.0 67.5,39.0 0.0,78.0 -67.5,39.0 -67.5,-39.0" stroke="#F28FAD" stroke-opacity=".55" stroke-dasharray="4 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/></polygon>
+      <polygon points="0.0,-62.0 53.7,-31.0 53.7,31.0 0.0,62.0 -53.7,31.0 -53.7,-31.0" fill="#0F2626" stroke="#00C9A7" stroke-width="2" filter="url(#glow)"/>
+      <polygon points="0.0,-50.0 43.3,-25.0 43.3,25.0 0.0,50.0 -43.3,25.0 -43.3,-25.0" stroke="#00C9A7" stroke-opacity=".35"/>
+      <text y="14" font-size="40" font-weight="900" text-anchor="middle" fill="#E6FFFA">AS</text></g>
+    <text x="165" y="242" font-size="16" font-weight="800" fill="#E6FFFA" text-anchor="middle" letter-spacing="1.5">AASHIF SHADIN K N</text>
+    <polygon points="56,252 290,252 282,274 48,274" fill="#0F2626" stroke="#00C9A7" stroke-opacity=".6"/>
+    <text x="173" y="267" font-size="10.5" fill="#00C9A7" text-anchor="middle" letter-spacing="2.5" font-weight="700">AI ENGINEER × FULL STACK</text>
+    <text x="26" y="312" font-size="9.5" fill="#5C7C7A" letter-spacing="3">ORIGIN</text><text x="26" y="329" font-size="11" fill="#CFEFE8">Coimbatore, Tamilnadu, India</text><text x="26" y="352" font-size="9.5" fill="#5C7C7A" letter-spacing="3">EDUCATION</text><text x="26" y="369" font-size="11" fill="#CFEFE8">B.Tech — AI &amp; Data Science</text><text x="26" y="392" font-size="9.5" fill="#5C7C7A" letter-spacing="3">VOICE</text><text x="26" y="409" font-size="11" fill="#CFEFE8">Tamil · English · Hindi · Urdu · Malayalam</text>
+    <polygon points="36,436 306,436 296,464 26,464" fill="#2A151E" stroke="#F28FAD" stroke-opacity=".9"/>
+    <circle cx="48" cy="450" r="4" fill="#F28FAD"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="62" y="454" font-size="10" fill="#F28FAD" letter-spacing="1.2" font-weight="700">OPEN TO INTERNSHIPS &amp; COLLABS</text>
+
+    <!-- signature moves -->
+    <text x="372" y="34" font-size="11" font-weight="800" fill="#00C9A7" letter-spacing="4">SIGNATURE MOVES</text>
+    <text x="548" y="34" font-size="12" fill="#F28FAD" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-weight="700">必殺技</text>
+    <path d="M630 29 H978" stroke="url(#fade)" stroke-width="1.5"/>
+    <polygon points="384,62 990,62 978,86 372,86" fill="#0F2626" stroke="#164040" stroke-opacity=".7"/><text x="396" y="79" font-size="11" font-weight="800" fill="#00C9A7">01</text><text x="428" y="79" font-size="13.5" fill="#E6FFFA">Intelligent Systems &amp; Agentic AI</text><path d="M952 69 l8 5 l-8 5" stroke="#00C9A7" stroke-width="1.8"/><polygon points="384,91 990,91 978,115 372,115" fill="#2A151E" stroke="#B45F7C" stroke-opacity=".7"/><text x="396" y="108" font-size="11" font-weight="800" fill="#F28FAD">02</text><text x="428" y="108" font-size="13.5" fill="#E6FFFA">Full Stack Web Engineering</text><path d="M952 98 l8 5 l-8 5" stroke="#F28FAD" stroke-width="1.8"/><polygon points="384,120 990,120 978,144 372,144" fill="#0F2626" stroke="#164040" stroke-opacity=".7"/><text x="396" y="137" font-size="11" font-weight="800" fill="#00C9A7">03</text><text x="428" y="137" font-size="13.5" fill="#E6FFFA">Machine Learning Pipelines</text><path d="M952 127 l8 5 l-8 5" stroke="#00C9A7" stroke-width="1.8"/><polygon points="384,149 990,149 978,173 372,173" fill="#2A151E" stroke="#B45F7C" stroke-opacity=".7"/><text x="396" y="166" font-size="11" font-weight="800" fill="#F28FAD">04</text><text x="428" y="166" font-size="13.5" fill="#E6FFFA">Data Science &amp; Predictive Analytics</text><path d="M952 156 l8 5 l-8 5" stroke="#F28FAD" stroke-width="1.8"/><polygon points="384,178 990,178 978,202 372,202" fill="#0F2626" stroke="#164040" stroke-opacity=".7"/><text x="396" y="195" font-size="11" font-weight="800" fill="#00C9A7">05</text><text x="428" y="195" font-size="13.5" fill="#E6FFFA">Scalable Backend Architecture</text><path d="M952 185 l8 5 l-8 5" stroke="#00C9A7" stroke-width="1.8"/>
+
+    <!-- speech bubble -->
+    <path d="M372 296 L346 324 L372 340" fill="#0B1418" stroke="#00C9A7" stroke-opacity=".7"/>
+    <path d="M372.5 262.5 H952.5 L978.5 288.5 V479.5 L978.5 479.5 H372.5 L372.5 479.5 V262.5 Z" fill="#0B1418" stroke="#00C9A7" stroke-opacity=".7"/>
+    <rect x="373" y="296" width="4" height="1" fill="#0B1418"/>
+    <rect x="720" y="263" width="258" height="120" fill="url(#htr)" mask="url(#bm)" opacity=".55"/>
+    <text x="392" y="312" font-size="64" font-weight="900" font-family="Georgia,serif" fill="#F28FAD" fill-opacity=".35">&#8220;</text>
+    <text x="424" y="318" font-size="14.5" fill="#CFEFE8" font-style="italic">I build systems that think, from intelligent recruitment</text><text x="424" y="343" font-size="14.5" fill="#CFEFE8" font-style="italic">engines and explainable AI models to AI-powered developer</text><text x="424" y="368" font-size="14.5" fill="#CFEFE8" font-style="italic">tools and data-driven forecasting platforms. Engineering</text><text x="424" y="393" font-size="14.5" fill="#CFEFE8" font-style="italic">software that is not just functional but meaningful.</text>
+    <text x="424" y="434" font-size="11" fill="#5C7C7A" letter-spacing="3">— THINK. BUILD. SOLVE.</text>
+    <path d="M424 424 H540" stroke="#F28FAD" stroke-width="1.5"/>
+    </svg>
