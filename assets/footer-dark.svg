@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" fill="none" role="img" aria-label="Footer — Think. Build. Solve."><title>Footer — Think. Build. Solve.</title><defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="neonLine" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyanIndigo" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <clipPath id="footClip"><rect x="0.5" y="0.5" width="999" height="139" rx="14"/></clipPath>
+    </defs><style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes drift { 0% { transform: translateX(0px); } 100% { transform: translateX(-180px); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes scanline { 0% { transform: translateY(-10px); } 100% { transform: translateY(150px); } }
+    
+    </style>
+    <rect x="0.5" y="0.5" width="999" height="139" rx="14" fill="#11161F" stroke="#222C3D"/>
+    <g clip-path="url(#footClip)">
+      <path d="M-320 104.0 L-306 105.6 L-292 107.1 L-278 108.4 L-264 109.3 L-250 109.9 L-236 110.0 L-222 109.6 L-208 108.9 L-194 107.7 L-180 106.3 L-166 104.7 L-152 103.1 L-138 101.5 L-124 100.1 L-110 99.0 L-96 98.3 L-82 98.0 L-68 98.2 L-54 98.8 L-40 99.8 L-26 101.1 L-12 102.6 L2 104.2 L16 105.9 L30 107.3 L44 108.6 L58 109.4 L72 109.9 L86 110.0 L100 109.5 L114 108.7 L128 107.5 L142 106.1 L156 104.5 L170 102.8 L184 101.3 L198 99.9 L212 98.9 L226 98.2 L240 98.0 L254 98.2 L268 98.9 L282 99.9 L296 101.3 L310 102.8 L324 104.5 L338 106.1 L352 107.5 L366 108.7 L380 109.5 L394 110.0 L408 109.9 L422 109.4 L436 108.6 L450 107.3 L464 105.9 L478 104.2 L492 102.6 L506 101.1 L520 99.8 L534 98.8 L548 98.2 L562 98.0 L576 98.3 L590 99.0 L604 100.1 L618 101.5 L632 103.1 L646 104.7 L660 106.3 L674 107.7 L688 108.9 L702 109.6 L716 110.0 L730 109.9 L744 109.3 L758 108.4 L772 107.1 L786 105.6 L800 104.0 L814 102.4 L828 100.9 L842 99.6 L856 98.7 L870 98.1 L884 98.0 L898 98.4 L912 99.1 L926 100.3 L940 101.7 L954 103.3 L968 104.9 L982 106.5 L996 107.9 L1010 109.0 L1024 109.7 L1038 110.0 L1052 109.8 L1066 109.2 L1080 108.2 L1094 106.9 L1108 105.4 L1122 103.8 L1136 102.1 L1150 100.7 L1164 99.4 L1178 98.6 L1192 98.1 L1206 98.0 L1220 98.5 L1234 99.3 L1248 100.5 L1262 101.9 L1276 103.5 L1290 105.2 L1304 106.7 L1318 108.1 L1332 109.1 L1346 109.8 L1360 110.0 L1374 109.8 L1388 109.1 L1402 108.1 L1416 106.7 L1430 105.2 L1444 103.5 L1458 101.9 L1472 100.5 L1486 99.3 L1500 98.5 L1514 98.0 L1528 98.1 L1542 98.6 L1556 99.4 L1570 100.7 L1584 102.1 L1598 103.8 L1612 105.4 L1626 106.9 L1640 108.2 L1640 140 L-320 140 Z" fill="#22D3EE" fill-opacity="0.06"><animateTransform attributeName="transform" type="translate" from="0 0" to="-320 0" dur="15s" repeatCount="indefinite"/></path>
+      <path d="M-220 114.0 L-206 115.9 L-192 117.6 L-178 118.7 L-164 119.0 L-150 118.5 L-136 117.4 L-122 115.7 L-108 113.7 L-94 111.8 L-80 110.2 L-66 109.2 L-52 109.0 L-38 109.6 L-24 110.8 L-10 112.6 L4 114.6 L18 116.5 L32 118.0 L46 118.8 L60 118.9 L74 118.3 L88 116.9 L102 115.1 L116 113.1 L130 111.3 L144 109.9 L158 109.1 L172 109.1 L186 109.9 L200 111.3 L214 113.1 L228 115.1 L242 116.9 L256 118.3 L270 118.9 L284 118.8 L298 118.0 L312 116.5 L326 114.6 L340 112.6 L354 110.8 L368 109.6 L382 109.0 L396 109.2 L410 110.2 L424 111.8 L438 113.7 L452 115.7 L466 117.4 L480 118.5 L494 119.0 L508 118.7 L522 117.6 L536 115.9 L550 114.0 L564 112.1 L578 110.4 L592 109.3 L606 109.0 L620 109.5 L634 110.6 L648 112.3 L662 114.3 L676 116.2 L690 117.8 L704 118.8 L718 119.0 L732 118.4 L746 117.2 L760 115.4 L774 113.4 L788 111.5 L802 110.0 L816 109.2 L830 109.1 L844 109.7 L858 111.1 L872 112.9 L886 114.9 L900 116.7 L914 118.1 L928 118.9 L942 118.9 L956 118.1 L970 116.7 L984 114.9 L998 112.9 L1012 111.1 L1026 109.7 L1040 109.1 L1054 109.2 L1068 110.0 L1082 111.5 L1096 113.4 L1110 115.4 L1124 117.2 L1138 118.4 L1152 119.0 L1166 118.8 L1180 117.8 L1194 116.2 L1208 114.3 L1222 112.3 L1236 110.6 L1250 109.5 L1264 109.0 L1278 109.3 L1292 110.4 L1306 112.1 L1320 114.0 L1334 115.9 L1348 117.6 L1362 118.7 L1376 119.0 L1390 118.5 L1404 117.4 L1418 115.7 L1432 113.7 L1440 140 L-220 140 Z" fill="#22D3EE" fill-opacity="0.09"><animateTransform attributeName="transform" type="translate" from="0 0" to="-220 0" dur="10s" repeatCount="indefinite"/></path>
+      <path d="M-150 124.0 L-136 125.9 L-122 127.2 L-108 127.4 L-94 126.5 L-80 124.7 L-66 122.7 L-52 121.1 L-38 120.5 L-24 121.0 L-10 122.6 L4 124.6 L18 126.4 L32 127.4 L46 127.3 L60 126.1 L74 124.1 L88 122.2 L102 120.8 L116 120.5 L130 121.4 L144 123.1 L158 125.2 L172 126.8 L186 127.5 L200 127.0 L214 125.6 L228 123.6 L242 121.7 L256 120.6 L270 120.7 L284 121.8 L298 123.7 L312 125.7 L326 127.1 L340 127.5 L354 126.7 L368 125.0 L382 123.0 L396 121.3 L410 120.5 L424 120.9 L438 122.3 L452 124.3 L466 126.2 L480 127.3 L494 127.4 L508 126.3 L522 124.4 L536 122.4 L550 121.0 L564 120.5 L578 121.2 L592 122.8 L606 124.9 L620 126.6 L634 127.5 L648 127.2 L662 125.8 L676 123.9 L690 121.9 L704 120.7 L718 120.6 L732 121.6 L746 123.4 L760 125.4 L774 127.0 L788 127.5 L802 126.9 L816 125.3 L830 123.3 L844 121.5 L858 120.6 L872 120.8 L886 122.1 L900 124.0 L914 125.9 L928 127.2 L942 127.4 L956 126.5 L970 124.7 L984 122.7 L998 121.1 L1012 120.5 L1026 121.0 L1040 122.6 L1054 124.6 L1068 126.4 L1082 127.4 L1096 127.3 L1110 126.1 L1124 124.1 L1138 122.2 L1152 120.8 L1166 120.5 L1180 121.4 L1194 123.1 L1208 125.2 L1222 126.8 L1236 127.5 L1250 127.0 L1264 125.6 L1278 123.6 L1292 121.7 L1300 140 L-150 140 Z" fill="#22D3EE" fill-opacity="0.13"><animateTransform attributeName="transform" type="translate" from="0 0" to="-150 0" dur="7s" repeatCount="indefinite"/></path>
+    </g>
+    <rect x="60" y="0.5" width="880" height="1.8" fill="url(#neonLine)"/>
+
+    <!-- Tiny Glowing Compass Star -->
+    <path d="M500 22 L502.8 30 L511 32.8 L502.8 35.6 L500 43.6 L497.2 35.6 L489 32.8 L497.2 30 Z"
+          fill="#22D3EE" filter="url(#glow)" style="animation: pulse 3.5s infinite"/>
+
+    <text x="500" y="68" class="sans" font-size="16" font-weight="600" fill="#E6EDF3" text-anchor="middle" letter-spacing="0.4">
+      Think. Build. Solve. <tspan fill="#22D3EE">·</tspan> Set sail and ship things that matter.
+    </text>
+    <text x="500" y="92" class="mono" font-size="11" fill="#64748B" text-anchor="middle" letter-spacing="1.4">
+      AASHIF SHADIN K N  ·  COIMBATORE, INDIA  ·  GITHUB.COM/AASHIF786
+    </text>
+    </svg>

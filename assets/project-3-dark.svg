@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="212" viewBox="0 0 492 212" fill="none" role="img" aria-label="Agricultural Price Prediction — view repository"><title>Agricultural Price Prediction — view repository</title><defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="neonLine" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyanIndigo" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    
+    </defs><style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes drift { 0% { transform: translateX(0px); } 100% { transform: translateX(-180px); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes scanline { 0% { transform: translateY(-10px); } 100% { transform: translateY(222px); } }
+    
+    </style>
+        <rect x="0.5" y="0.5" width="491" height="211" rx="14" fill="#11161F" stroke="#222C3D"/>
+        <!-- Top corner trace -->
+        <path d="M0.5 34 V14 Q0.5 0.5 14 0.5 H72" stroke="#22D3EE" stroke-width="1.8"/>
+        <!-- Eyebrow & Arrow -->
+        <text x="24" y="34" class="mono" font-size="10.5" font-weight="700" fill="#22D3EE" letter-spacing="1.8">QUEST 03 // MACHINE LEARNING · FORECASTING</text>
+        <path d="M458 34 L470 22 M462 22 H470 V30" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- Title & Description -->
+        <text x="24" y="68" class="sans" font-size="18.5" font-weight="700" fill="#E6EDF3">Agricultural Price Prediction</text>
+        <text x="24" y="98" font-size="12.5" fill="#9BA7B8" class="sans">Commodity price forecasting system built with</text><text x="24" y="116" font-size="12.5" fill="#9BA7B8" class="sans">feature engineering, time-series signals, and ML</text><text x="24" y="134" font-size="12.5" fill="#9BA7B8" class="sans">modeling.</text>
+
+        <!-- Anime HUD Micro-glyph -->
+        
+        <g transform="translate(402,134)">
+          <rect width="64" height="40" rx="7" fill="#161E2B" stroke="#222C3D"/>
+          <path d="M8 28 Q18 10 28 22 T48 12 L56 14" stroke="#22D3EE" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="48" cy="12" r="3" fill="#F59E0B" style="animation: pulse 2.2s infinite"/>
+        </g>
+
+        <!-- Tech Pills -->
+        <rect x="24" y="160" width="59" height="24" rx="12" fill="#161E2B" stroke="#222C3D"/><text x="54" y="175.5" class="mono" font-size="10.5" fill="#9BA7B8" text-anchor="middle">Python</text><rect x="91.0" y="160" width="59" height="24" rx="12" fill="#161E2B" stroke="#222C3D"/><text x="120" y="175.5" class="mono" font-size="10.5" fill="#9BA7B8" text-anchor="middle">Pandas</text><rect x="158.0" y="160" width="98" height="24" rx="12" fill="#161E2B" stroke="#222C3D"/><text x="207" y="175.5" class="mono" font-size="10.5" fill="#9BA7B8" text-anchor="middle">Scikit-Learn</text><rect x="264.0" y="160" width="85" height="24" rx="12" fill="#161E2B" stroke="#222C3D"/><text x="306" y="175.5" class="mono" font-size="10.5" fill="#9BA7B8" text-anchor="middle">Matplotlib</text>
+        </svg>

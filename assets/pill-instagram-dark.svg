@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="38" viewBox="0 0 162 38" fill="none" role="img" aria-label="@sleepyy_zoro"><title>@sleepyy_zoro</title><defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="neonLine" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyanIndigo" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    
+    </defs><style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes drift { 0% { transform: translateX(0px); } 100% { transform: translateX(-180px); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes scanline { 0% { transform: translateY(-10px); } 100% { transform: translateY(48px); } }
+    
+    </style>
+        <rect x="0.5" y="0.5" width="161" height="37" rx="10" fill="#11161F" stroke="#222C3D"/>
+        <g transform="translate(13, 11)"><path d="M4.8 2h6.4A2.8 2.8 0 0 1 14 4.8v6.4a2.8 2.8 0 0 1-2.8 2.8H4.8A2.8 2.8 0 0 1 2 11.2V4.8A2.8 2.8 0 0 1 4.8 2zm3.2 3.1a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8zm3.7-.9a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4z" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+        <text x="36" y="23.5" class="sans" font-size="13" font-weight="600" fill="#E6EDF3">@sleepyy_zoro</text>
+        <path d="M141 23 L148 16 M143 16 H148 V21" stroke="#64748B" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
